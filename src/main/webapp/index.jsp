@@ -6,7 +6,7 @@
 <body>
 <h1>Welcome to the Indian Airlines </h1>
     <p>You can book tickets around the world.</p>
-
+    <p> hii </p>
     <h3>Menu </h3>
     <ul>
         <li><a href="register.jsp">Register first</a></li>
