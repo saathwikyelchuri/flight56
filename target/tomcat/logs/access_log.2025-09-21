@@ -1,0 +1,6 @@
+0:0:0:0:0:0:0:1 - - [21/Sep/2025:21:19:09 +0530] "GET / HTTP/1.1" 404 - http-bio-8080-exec-1 0
+0:0:0:0:0:0:0:1 - - [21/Sep/2025:21:19:29 +0530] "GET /LibraryRegistration HTTP/1.1" 302 - http-bio-8080-exec-2 0
+0:0:0:0:0:0:0:1 - - [21/Sep/2025:21:19:30 +0530] "GET /LibraryRegistration/ HTTP/1.1" 200 362 http-bio-8080-exec-3 810
+0:0:0:0:0:0:0:1 - - [21/Sep/2025:21:19:30 +0530] "GET /favicon.ico HTTP/1.1" 404 - http-bio-8080-exec-4 0
+0:0:0:0:0:0:0:1 - - [21/Sep/2025:21:19:34 +0530] "GET /LibraryRegistration/register.jsp HTTP/1.1" 200 659 http-bio-8080-exec-5 114
+0:0:0:0:0:0:0:1 - - [21/Sep/2025:21:19:38 +0530] "GET /LibraryRegistration/loginpage.jsp HTTP/1.1" 200 312 http-bio-8080-exec-6 140
